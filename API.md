@@ -19,6 +19,7 @@ www.blah.blah/api?action=userinfo&id=thebob
     "first_name": "Bob",
     "last_name": "Pepper",
     "achievements": ["blah blah", "blah blah blah"],
+    "score": 57454892,
     "places":
     [
         {
