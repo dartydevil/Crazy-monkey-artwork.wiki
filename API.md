@@ -87,6 +87,7 @@ www.blah.blah/api?action=findplaces&longitude=3.1415&latitude=42.0&radius=1.0
 ```
 
 ## Scoreboard action
+The number of returned users may be less than num.
 ## Request
 www.blah.blah/api?action=scoreboard&num=2
 ### Response (formatted)
