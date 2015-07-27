@@ -34,9 +34,45 @@ Actions:
 ## New user action
 ### Request
 ### Response (formatted)
-```
+```json
 {
     "success": "true",
     "uuid": "nf479wesptgh4j8"
+}
+```
+
+## Delete user action
+### Request
+### Response (formatted)
+```json
+{
+    "success": "true"
+}
+```
+
+## Search places action
+### Request
+### Response (formatted)
+```json
+{
+    "places":
+    [
+        {
+            "country": "uk",
+            "label": "Bob Street",
+            "longitude": 3.1415,
+            "latitude": 42.0,
+            "uuid": "uk - 31415"
+        }
+    ]
+}
+```
+
+## Update user action
+### Request
+### Response (formatted)
+```json
+{
+    "success": "true"
 }
 ```
