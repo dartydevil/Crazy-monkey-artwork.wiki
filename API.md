@@ -84,7 +84,7 @@ www.blah.blah/api?action=findplaces&longitude=3.1415&latitude=42.0&radius=1.0
 
 ## Update user action
 ### Request
-www.blah.blah/api?action=userupdate&place=uk31415
+www.blah.blah/api?action=updateuser&place=uk31415
 ### Response (formatted)
 ```json
 {
