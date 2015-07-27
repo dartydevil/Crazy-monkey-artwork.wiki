@@ -11,13 +11,12 @@ Actions:
 
 ## User info action
 ### Request
-www.blah.blah/api?action=userinfo
+www.blah.blah/api?action=userinfo&id=thebob
 ### Response (formatted)
 ```json
 {
     "first_name": "Bob",
     "last_name": "Pepper",
-    "id": "thebob",
     "achievements": ["blah blah", "blah blah blah"],
     "places":
     [
