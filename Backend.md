@@ -1,9 +1,6 @@
-# Storing
-User data being saved on to the server
-
-# Retrieving
-User seeing his results 
-
-Features of the back-end
-User data
-Database of crimes
+# Backend
+- Another name for the server.
+- Contains data about the users.
+- Contains data about the crimes.
+- Contains data about UK street IDs generated from the crime data.
+- Supplies an [API](https://github.com/dartydevil/Crazy-monkey-artwork/wiki/API)
