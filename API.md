@@ -65,7 +65,7 @@ www.blah.blah/api?action=deleteuser&id=thebob
 ## Search places action
 Finds places within a radius (in miles).
 ### Request
-www.blah.blah/api?action=placefind&longitude=3.1415&latitude=42.0&radius=1.0
+www.blah.blah/api?action=findplaces&longitude=3.1415&latitude=42.0&radius=1.0
 ### Response (formatted)
 ```json
 {
