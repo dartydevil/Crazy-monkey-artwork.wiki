@@ -3,7 +3,7 @@
 Actions:
 - User info. Priority: high
 - New user. Priority: high
-- Search users. Priority: high
+- Search users. Priority: low
 - Delete user. Priority: low
 - Search places. Priority: high
 - Scoreboard. Priority: medium
