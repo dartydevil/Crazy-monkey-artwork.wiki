@@ -86,6 +86,17 @@ www.blah.blah/api?action=findplaces&longitude=3.1415&latitude=42.0&radius=1.0
 }
 ```
 
+## Scoreboard user action
+## Request
+www.blah.blah/api?action=scoreboard&num=2
+### Response (formatted)
+```json
+{
+    "success": true,
+    "users": ["thebob", "the_user_with_a_lower_score_than_bob"]
+}
+```
+
 ## Update user action
 ### Request
 www.blah.blah/api?action=updateuser&user=thebob&place=uk31415
