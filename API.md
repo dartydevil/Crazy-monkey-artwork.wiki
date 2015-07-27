@@ -86,7 +86,7 @@ www.blah.blah/api?action=findplaces&longitude=3.1415&latitude=42.0&radius=1.0
 }
 ```
 
-## Scoreboard user action
+## Scoreboard action
 ## Request
 www.blah.blah/api?action=scoreboard&num=2
 ### Response (formatted)
