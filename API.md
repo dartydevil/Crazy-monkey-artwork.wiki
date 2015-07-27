@@ -3,6 +3,7 @@
 Actions:
 - User info. Priority: high
 - New user. Priority: high
+- Search users. Priority: high
 - Delete user. Priority: low
 - Search places. Priority: high
 - Scoreboard. Priority: medium
@@ -10,6 +11,7 @@ Actions:
 
 ## User info action
 ### Request
+www.blah.blah/api?action=userinfo
 ### Response (formatted)
 ```json
 {
@@ -33,6 +35,7 @@ Actions:
 
 ## New user action
 ### Request
+www.blah.blah/api?action=newuser;firstname=Bob;lastname=Pepper
 ### Response (formatted)
 ```json
 {
@@ -41,8 +44,19 @@ Actions:
 }
 ```
 
+## Search users action
+### Request
+www.blah.blah/api?action=finduser;firstname=Bob;lastname=Pepper
+### Response (formatted)
+```json
+{
+    "results": ["nf479wesptgh4j8"]
+}
+```
+
 ## Delete user action
 ### Request
+www.blah.blah/api?action=deleteuser;uuid=nf479wesptgh4j8
 ### Response (formatted)
 ```json
 {
@@ -51,7 +65,9 @@ Actions:
 ```
 
 ## Search places action
+Finds places within a radius (in miles).
 ### Request
+www.blah.blah/api?action=placefind;longitude=3.1415;latitude=42.0;radius=1.0
 ### Response (formatted)
 ```json
 {
@@ -62,7 +78,7 @@ Actions:
             "label": "Bob Street",
             "longitude": 3.1415,
             "latitude": 42.0,
-            "uuid": "uk - 31415"
+            "uuid": "uk31415"
         }
     ]
 }
@@ -70,6 +86,7 @@ Actions:
 
 ## Update user action
 ### Request
+www.blah.blah/api?action=userupdate;place=uk31415
 ### Response (formatted)
 ```json
 {
