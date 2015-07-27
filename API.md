@@ -35,7 +35,7 @@ www.blah.blah/api?action=userinfo
 
 ## New user action
 ### Request
-www.blah.blah/api?action=newuser;firstname=Bob;lastname=Pepper
+www.blah.blah/api?action=newuser&firstname=Bob&lastname=Pepper
 ### Response (formatted)
 ```json
 {
@@ -46,7 +46,7 @@ www.blah.blah/api?action=newuser;firstname=Bob;lastname=Pepper
 
 ## Search users action
 ### Request
-www.blah.blah/api?action=finduser;firstname=Bob;lastname=Pepper
+www.blah.blah/api?action=finduser&firstname=Bob&lastname=Pepper
 ### Response (formatted)
 ```json
 {
@@ -56,7 +56,7 @@ www.blah.blah/api?action=finduser;firstname=Bob;lastname=Pepper
 
 ## Delete user action
 ### Request
-www.blah.blah/api?action=deleteuser;uuid=nf479wesptgh4j8
+www.blah.blah/api?action=deleteuser&uuid=nf479wesptgh4j8
 ### Response (formatted)
 ```json
 {
@@ -67,7 +67,7 @@ www.blah.blah/api?action=deleteuser;uuid=nf479wesptgh4j8
 ## Search places action
 Finds places within a radius (in miles).
 ### Request
-www.blah.blah/api?action=placefind;longitude=3.1415;latitude=42.0;radius=1.0
+www.blah.blah/api?action=placefind&longitude=3.1415&latitude=42.0&radius=1.0
 ### Response (formatted)
 ```json
 {
@@ -86,7 +86,7 @@ www.blah.blah/api?action=placefind;longitude=3.1415;latitude=42.0;radius=1.0
 
 ## Update user action
 ### Request
-www.blah.blah/api?action=userupdate;place=uk31415
+www.blah.blah/api?action=userupdate&place=uk31415
 ### Response (formatted)
 ```json
 {
