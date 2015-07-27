@@ -1,4 +1,3 @@
-# Backend
 - Another name for the server.
 - Contains data about the users.
 - Contains data about the crimes.
