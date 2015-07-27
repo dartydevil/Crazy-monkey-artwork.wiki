@@ -26,7 +26,7 @@ www.blah.blah/api?action=userinfo&id=thebob
             "label": "Bob Street",
             "longitude": 3.1415,
             "latitude": 42.0,
-            "id": "uk - 31415"
+            "id": "uk31415"
         }
     ]
 }
