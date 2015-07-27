@@ -17,7 +17,7 @@ www.blah.blah/api?action=userinfo
 {
     "first_name": "Bob",
     "last_name": "Pepper",
-    "uid": "nf479wesptgh4j8",
+    "id": "thebob",
     "achievements": ["blah blah", "blah blah blah"],
     "places":
     [
@@ -26,7 +26,7 @@ www.blah.blah/api?action=userinfo
             "label": "Bob Street",
             "longitude": 3.1415,
             "latitude": 42.0,
-            "uuid": "uk - 31415"
+            "id": "uk - 31415"
         }
     ]
 }
@@ -35,12 +35,11 @@ www.blah.blah/api?action=userinfo
 
 ## New user action
 ### Request
-www.blah.blah/api?action=newuser&firstname=Bob&lastname=Pepper
+www.blah.blah/api?action=newuser&firstname=Bob&lastname=Pepper&id=thebob
 ### Response (formatted)
 ```json
 {
-    "success": "true",
-    "uid": "nf479wesptgh4j8"
+    "success": "true"
 }
 ```
 
@@ -56,7 +55,7 @@ www.blah.blah/api?action=finduser&firstname=Bob&lastname=Pepper
 
 ## Delete user action
 ### Request
-www.blah.blah/api?action=deleteuser&uuid=nf479wesptgh4j8
+www.blah.blah/api?action=deleteuser&id=thebob
 ### Response (formatted)
 ```json
 {
@@ -78,7 +77,7 @@ www.blah.blah/api?action=placefind&longitude=3.1415&latitude=42.0&radius=1.0
             "label": "Bob Street",
             "longitude": 3.1415,
             "latitude": 42.0,
-            "uid": "uk31415"
+            "id": "uk31415"
         }
     ]
 }
