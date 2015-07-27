@@ -5,11 +5,5 @@ User data being saved on to the server
 User seeing his results 
 
 Features of the back-end
-User achievements
-UUID
+User data
 Database of crimes
-
-# Framework
-- Tornado?
-- http://werkzeug.pocoo.org/?
-- ???
