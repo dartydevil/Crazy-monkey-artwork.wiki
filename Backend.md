@@ -8,3 +8,7 @@ Features of the back-end
 User achievements
 UUID
 Database of crimes
+
+# Framework
+- Tornado?
+- ???
