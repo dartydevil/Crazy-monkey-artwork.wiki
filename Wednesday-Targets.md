@@ -1,3 +1,3 @@
-A working online server 
-A functioning Client
-API ready
+* A working online server 
+* A functioning Client
+* API ready
