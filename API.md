@@ -17,7 +17,7 @@ www.blah.blah/api?action=userinfo
 {
     "first_name": "Bob",
     "last_name": "Pepper",
-    "uuid": "nf479wesptgh4j8",
+    "uid": "nf479wesptgh4j8",
     "achievements": ["blah blah", "blah blah blah"],
     "places":
     [
@@ -40,7 +40,7 @@ www.blah.blah/api?action=newuser;firstname=Bob;lastname=Pepper
 ```json
 {
     "success": "true",
-    "uuid": "nf479wesptgh4j8"
+    "uid": "nf479wesptgh4j8"
 }
 ```
 
@@ -78,7 +78,7 @@ www.blah.blah/api?action=placefind;longitude=3.1415;latitude=42.0;radius=1.0
             "label": "Bob Street",
             "longitude": 3.1415,
             "latitude": 42.0,
-            "uuid": "uk31415"
+            "uid": "uk31415"
         }
     ]
 }
