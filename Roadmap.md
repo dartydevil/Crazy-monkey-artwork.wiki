@@ -1,4 +1,3 @@
-# Roadmap
 ## Monday - Wednesday
 ### MVP (minimum viable product)
 * A working online server 
