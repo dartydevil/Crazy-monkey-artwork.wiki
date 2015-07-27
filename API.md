@@ -29,3 +29,14 @@ Actions:
     ]
 }
 ```
+
+
+## New user action
+### Request
+### Response (formatted)
+```
+{
+    "success": "true",
+    "uuid": "nf479wesptgh4j8"
+}
+```
