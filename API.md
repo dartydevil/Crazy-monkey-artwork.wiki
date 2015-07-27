@@ -15,6 +15,7 @@ www.blah.blah/api?action=userinfo&id=thebob
 ### Response (formatted)
 ```json
 {
+    "success": "true"
     "first_name": "Bob",
     "last_name": "Pepper",
     "achievements": ["blah blah", "blah blah blah"],
@@ -39,6 +40,7 @@ www.blah.blah/api?action=newuser&firstname=Bob&lastname=Pepper&id=thebob
 ```json
 {
     "success": "true"
+    "success": "true"
 }
 ```
 
@@ -48,6 +50,7 @@ www.blah.blah/api?action=finduser&firstname=Bob&lastname=Pepper
 ### Response (formatted)
 ```json
 {
+    "success": "true"
     "results": ["nf479wesptgh4j8"]
 }
 ```
@@ -59,6 +62,7 @@ www.blah.blah/api?action=deleteuser&id=thebob
 ```json
 {
     "success": "true"
+    "success": "true"
 }
 ```
 
@@ -69,6 +73,7 @@ www.blah.blah/api?action=findplaces&longitude=3.1415&latitude=42.0&radius=1.0
 ### Response (formatted)
 ```json
 {
+    "success": "true"
     "places":
     [
         {
