@@ -1,5 +1,3 @@
-# API
-
 ## Actions
 - User info. Priority: high
 - New user. Priority: high
