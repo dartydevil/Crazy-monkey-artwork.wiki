@@ -1,12 +1,10 @@
-Look at the markdown. It does not render properly here.
-
 ```
-| Scoreboard | Go |
-|-----------------|
-|                 |
-|  Page specific  |
-|                 |
-+-----------------+
+| Scoreboard | Go | Achievements |
+|--------------------------------|
+|                                |
+|          Page specific         |
+|                                |
++--------------------------------+
 
 Scoreboard:
 +-----------------------------+
