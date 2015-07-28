@@ -1,5 +1,6 @@
 Look at the markdown. It does not render properly here.
 
+```
 | Scoreboard | Go |
 |-----------------|
 |                 |
@@ -31,3 +32,4 @@ Go:
 - When you are close or at the marker, you will be at it.
 - If the height is larget than the width then rad will be at the top (low priority)
 - The origin is the gps location though it can be manually changed (by using the map controls?).
+```
