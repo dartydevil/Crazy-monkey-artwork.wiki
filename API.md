@@ -66,7 +66,8 @@ www.blah.blah/api?action=findplaces&longitude=3.1415&latitude=42.0&radius=1.0
             "label": "Bob Street",
             "longitude": 3.1415,
             "latitude": 42.0,
-            "id": "ukgrsgrsdxfhtr"
+            "id": "ukgrsgrsdxfhtr",
+            "num_crimes": 31415
         }
     ]
 }
