@@ -1,0 +1,1 @@
+- Automatic view radius for the map depending on the zoom.
