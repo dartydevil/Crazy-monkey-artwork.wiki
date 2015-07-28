@@ -1,27 +1,29 @@
-| Scoreboard | Go |<br/>
-|-----------------|<br/>
-|                 |<br/>
-|  Page specific  |<br/>
-|                 |<br/>
-+-----------------+<br/>
+Look at the markdown. It does not render properly here.
 
-Scoreboard:<br/>
-+-----------------------------+<br/>
-|   Bob Pepper - 314 points   |<br/>
-|   Rob Popper - 42 points    |<br/>
-|                             |<br/>
-|                             |<br/>
-|                             |<br/>
-+-----------------------------+<br/>
+| Scoreboard | Go |
+|-----------------|
+|                 |
+|  Page specific  |
+|                 |
++-----------------+
 
-Go:<br/>
-+-----------------------------+-+<br/>
-|                             |r|<br/>
-|                             |a|<br/>
-|             Map             |d|<br/>
-|                             | |<br/>
-|                             | |<br/>
-+-----------------------------+-+<br/>
+Scoreboard:
++-----------------------------+
+|   Bob Pepper - 314 points   |
+|   Rob Popper - 42 points    |
+|                             |
+|                             |
+|                             |
++-----------------------------+
+
+Go:
++-----------------------------+-+
+|                             |r|
+|                             |a|
+|             Map             |d|
+|                             | |
+|                             | |
++-----------------------------+-+
 
 - The map has markers where you can go.
 - rad is a scroll thingy which controls the radius
