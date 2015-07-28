@@ -1,7 +1,6 @@
 ## Actions
 - User info. Priority: high
 - New user. Priority: high
-- Search users. Priority: low
 - Delete user. Priority: low
 - Search places. Priority: high
 - Scoreboard. Priority: medium
@@ -39,17 +38,6 @@ www.blah.blah/api?action=newuser&firstname=Bob&lastname=Pepper&id=thebob
 ```json
 {
     "success": true
-}
-```
-
-## Search users action
-### Request
-www.blah.blah/api?action=finduser&firstname=Bob&lastname=Pepper
-### Response (formatted)
-```json
-{
-    "success": true,
-    "results": ["nf479wesptgh4j8"]
 }
 ```
 
@@ -98,7 +86,7 @@ www.blah.blah/api?action=scoreboard&num=2
 
 ## Update user action
 ### Request
-www.blah.blah/api?action=updateuser&user=thebob&place=uk31415
+www.blah.blah/api?action=updateuser&user=thebob&place=ukgrsgrsdxfhtr
 ### Response (formatted)
 ```json
 {
