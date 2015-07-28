@@ -1,1 +1,2 @@
 - Automatic view radius for the map depending on the zoom.
+- Travel modes: https://developers.google.com/maps/documentation/javascript/3.exp/reference#TravelMode
