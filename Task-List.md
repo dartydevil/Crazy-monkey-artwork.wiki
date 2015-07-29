@@ -2,4 +2,4 @@
 - Map page - PendingChaos
 - Scoreboard page - DartyDevil
 - Improve the data
-* Server setup ready for everything FINN
+* Server setup ready for everything - Finn
