@@ -1,4 +1,4 @@
-- Achievements page - Finn or DartyDevil
+- Achievements page - Finn
 - Map page - PendingChaos
-- Scoreboard page - Finn or DartyDevil
+- Scoreboard page - DartyDevil
 * Server setup ready for everything DartyDevil
