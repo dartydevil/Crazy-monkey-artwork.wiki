@@ -1,5 +1,4 @@
 - Achievements page - Finn
-- Map page - PendingChaos
 - Scoreboard page - DartyDevil
-- Improve the data
+- Improve the data - PendingChaos
 * Server setup ready for everything - Finn
