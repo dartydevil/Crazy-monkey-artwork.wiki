@@ -1,4 +1,4 @@
-- Client - Finn
-- Backend api - Pending Chaos
-- Backend processing - Pending Chaos and DartyDevil
+- Achievements page - Finn or DartyDevil
+- Map page - PendingChaos
+- Scoreboard page - Finn or DartyDevil
 * Server setup ready for everything DartyDevil
