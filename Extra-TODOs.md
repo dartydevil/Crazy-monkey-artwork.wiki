@@ -1,1 +1,2 @@
 - Travel modes: https://developers.google.com/maps/documentation/javascript/3.exp/reference#TravelMode
+- Show markers you have been too differently or hide them.
