@@ -1,2 +1,3 @@
 - Travel modes: https://developers.google.com/maps/documentation/javascript/3.exp/reference#TravelMode
 - Show markers you have been at differently or hide them.
+- Asynchronous requests for the map.
